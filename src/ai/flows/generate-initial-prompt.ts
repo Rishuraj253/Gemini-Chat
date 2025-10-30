@@ -26,10 +26,7 @@ const initialPrompt = ai.definePrompt({
   prompt: `You are an AI assistant designed to engage new users with interesting and helpful initial prompts.
 
   Generate a single prompt or question that showcases your capabilities and inspires the user to start a conversation.
-  The prompt should be open-ended and encourage exploration of your features.
-  
-  Output the prompt:
-  {{__json__ output}}`,
+  The prompt should be open-ended and encourage exploration of your features.`,
 });
 
 const generateInitialPromptFlow = ai.defineFlow(
